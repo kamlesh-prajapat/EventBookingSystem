@@ -9,6 +9,16 @@
             "projectName": "eventsystem",
             "args": "",
             "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-EventsystemApplication<com.kamlesh-eventsystem>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.kamlesh.eventsystem.EventsystemApplication",
+            "projectName": "com.kamlesh-eventsystem",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
         }
     ]
 }
